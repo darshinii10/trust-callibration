@@ -1,0 +1,34 @@
+{
+  "ppo": {
+    "num_episodes": 100,
+    "avg_reward": 16.8145,
+    "std_reward": 9.259180025790622,
+    "avg_accuracy": 0.884,
+    "std_accuracy": 0.19037857022259624,
+    "avg_false_escalations": 0.16,
+    "avg_missed_threats": 0.0,
+    "avg_conflict": 0.14259938294348928,
+    "avg_uncertainty": 0.3222952988637239,
+    "adversarial_robustness": 0.7842105263157895,
+    "false_escalation_rate": 0.16,
+    "missed_threat_rate": 0.0
+  },
+  "baseline": {
+    "num_episodes": 100,
+    "avg_reward": 13.295,
+    "std_reward": 10.881189043482337,
+    "avg_accuracy": 0.8185000000000002,
+    "std_accuracy": 0.2216590850833775,
+    "avg_false_escalations": 0.2,
+    "avg_missed_threats": 0.0,
+    "avg_conflict": 0.1557925524081572,
+    "avg_uncertainty": 0.33139717375611255,
+    "adversarial_robustness": 0.47105263157894744,
+    "false_escalation_rate": 0.2,
+    "missed_threat_rate": 0.0
+  },
+  "comparison": {
+    "reward_improvement": 26.47235802933433,
+    "accuracy_improvement": 8.002443494196672
+  }
+}

@@ -1,0 +1,228 @@
+name: trust-calibration-env
+version: 1.0.0
+
+description: >
+  Reinforcement learning environment for adaptive trust calibration across
+  noisy, delayed, conflicting, and adversarial information sources in
+  threat decision-making.
+
+metadata:
+  author: Trust Calibration Team
+  tags:
+    - reinforcement-learning
+    - trust-calibration
+    - multi-source-fusion
+    - adversarial-robustness
+    - cybersecurity
+
+  difficulty_levels:
+    - easy
+    - medium
+    - hard
+
+  scenario_types:
+    - clean_consensus
+    - moderate_disagreement
+    - adversarial_feed
+    - delayed_evidence
+    - false_positive_cascade
+    - hidden_threat
+    - noisy_benign
+    - ambiguous_mixed
+
+
+environment:
+  name: TrustCalibrationEnv-v0
+  type: gymnasium
+
+  observation_space:
+    type: Box
+    shape: [27]
+    dtype: float32
+    description: |
+      Continuous observation vector containing:
+      - Source scores (4)
+      - Source confidences (4)
+      - Trust weights (4)
+      - Suppression flags (4)
+      - Reliability history (4)
+      - Conflict score (1)
+      - Uncertainty score (1)
+      - Decision history (3)
+      - Scenario difficulty (1)
+      - Step progress (1)
+
+  action_space:
+    type: Discrete
+    n: 8
+    description: |
+      Trust calibration strategies:
+      0: Balanced
+      1: Trust Detectors
+      2: Trust Rules
+      3: Suppress Unreliable
+      4: Conservative
+      5: Aggressive
+      6: Defensive
+      7: Evidence-Driven
+
+  reward_range: [0.0, 1.0]
+
+  reward_components:
+    decision_correctness:
+      range: [0.0, 1.0]
+      description: Reward for correct decision
+
+    false_escalation_penalty:
+      value: -0.5
+      description: Penalty for unnecessary escalation
+
+    missed_threat_penalty:
+      value: -0.8
+      description: Penalty for missed threats
+
+    calibration_bonus:
+      range: [0.0, 0.3]
+      description: Reward for uncertainty-aware decisions
+
+    suppression_bonus:
+      range: [0.0, 0.2]
+      description: Reward for suppressing unreliable sources
+
+    trust_adaptation_quality:
+      range: [0.0, 0.1]
+      description: Reward for stable trust evolution
+
+    episode_bonus:
+      range: [0.0, 1.0]
+      description: Terminal reward for overall performance
+
+
+information_sources:
+  - name: anomaly_detector
+    characteristics: High sensitivity, prone to false positives
+    reliability_range: [0.6, 0.9]
+
+  - name: network_monitor
+    characteristics: Baseline detector with noise
+    reliability_range: [0.5, 0.8]
+
+  - name: rule_engine
+    characteristics: Conservative and reliable
+    reliability_range: [0.7, 0.95]
+
+  - name: unreliable_feed
+    characteristics: Can be adversarial
+    reliability_range: [0.2, 0.7]
+
+
+operational_decisions:
+  - IGNORE
+  - INVESTIGATE
+  - ESCALATE
+
+
+tasks:
+  - id: train
+    description: Train PPO agent
+    command: python training/train.py
+
+  - id: evaluate
+    description: Evaluate trained agent
+    command: python training/evaluate.py --model_path outputs/best_model.pth
+
+  - id: baseline
+    description: Run baseline policy
+    command: python training/baseline.py
+
+  - id: visualize
+    description: Generate performance plots
+    command: python training/plots.py
+
+
+evaluation_protocol:
+  difficulty_progression:
+    - easy
+    - medium
+    - hard
+
+  scoring:
+    type: normalized
+    range: [0.0, 1.0]
+    partial_credit: true
+
+
+grader:
+  type: automated
+
+  metrics:
+    - name: average_reward
+      target: "> 1.5"
+
+    - name: decision_accuracy
+      target: "> 0.75"
+
+    - name: false_escalation_rate
+      target: "< 0.15"
+
+    - name: missed_threat_rate
+      target: "< 0.20"
+
+    - name: adversarial_robustness
+      target: "> 0.70"
+
+  comparison:
+    baseline: deterministic_weighted_average
+    expected_improvement: "> 20%"
+
+
+api:
+  endpoints:
+    - path: /health
+      method: GET
+
+    - path: /reset
+      method: POST
+
+    - path: /step
+      method: POST
+
+    - path: /state
+      method: GET
+
+    - path: /tasks
+      method: GET
+
+    - path: /grader
+      method: POST
+
+    - path: /infer
+      method: POST
+
+
+reproducibility:
+  seed_support: true
+  deterministic_scenarios: true
+  fixed_evaluation: true
+
+
+deployment:
+  docker_support: true
+  api: FastAPI
+  dashboard: Streamlit
+  port: 8000
+
+
+baseline:
+  type: deterministic
+
+  weights: [0.3, 0.25, 0.35, 0.1]
+
+  decision_mapping:
+    ignore_threshold: 0.3
+    investigate_threshold: 0.6
+
+  properties:
+    - no_adaptation
+    - reproducible
+    - interpretable

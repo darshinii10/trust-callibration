@@ -1,0 +1,1888 @@
+{
+  "episodes": [
+    {
+      "episode": 1,
+      "reward": 6.500000000000001,
+      "accuracy": 0.7,
+      "steps": 20,
+      "trajectory": [
+        {
+          "step": 1,
+          "action": 2,
+          "reward": -1.3,
+          "decision": "ESCALATE",
+          "true_class": "INVESTIGATE",
+          "conflict": 0.08568909889137408,
+          "uncertainty": 0.4051001871110919
+        },
+        {
+          "step": 2,
+          "action": 2,
+          "reward": 1.0,
+          "decision": "INVESTIGATE",
+          "true_class": "INVESTIGATE",
+          "conflict": 0.1744893503175904,
+          "uncertainty": 0.31406203887244294
+        },
+        {
+          "step": 3,
+          "action": 2,
+          "reward": 1.0,
+          "decision": "INVESTIGATE",
+          "true_class": "INVESTIGATE",
+          "conflict": 0.17393984132528711,
+          "uncertainty": 0.3682684005856181
+        },
+        {
+          "step": 4,
+          "action": 2,
+          "reward": 1.0,
+          "decision": "INVESTIGATE",
+          "true_class": "INVESTIGATE",
+          "conflict": 0.1284229314481635,
+          "uncertainty": 0.4328810046345153
+        },
+        {
+          "step": 5,
+          "action": 2,
+          "reward": 1.0,
+          "decision": "INVESTIGATE",
+          "true_class": "INVESTIGATE",
+          "conflict": 0.1181254430871224,
+          "uncertainty": 0.3470673453202065
+        },
+        {
+          "step": 6,
+          "action": 2,
+          "reward": 1.0,
+          "decision": "INVESTIGATE",
+          "true_class": "INVESTIGATE",
+          "conflict": 0.11127024233479335,
+          "uncertainty": 0.4273420181797006
+        },
+        {
+          "step": 7,
+          "action": 2,
+          "reward": 1.0,
+          "decision": "INVESTIGATE",
+          "true_class": "INVESTIGATE",
+          "conflict": 0.1602496299631697,
+          "uncertainty": 0.3320097826042337
+        },
+        {
+          "step": 8,
+          "action": 2,
+          "reward": -1.3,
+          "decision": "ESCALATE",
+          "true_class": "INVESTIGATE",
+          "conflict": 0.06450378781773582,
+          "uncertainty": 0.47406312527634525
+        },
+        {
+          "step": 9,
+          "action": 2,
+          "reward": 1.0,
+          "decision": "INVESTIGATE",
+          "true_class": "INVESTIGATE",
+          "conflict": 0.07963550438388729,
+          "uncertainty": 0.4611973218686458
+        },
+        {
+          "step": 10,
+          "action": 2,
+          "reward": 1.0,
+          "decision": "INVESTIGATE",
+          "true_class": "INVESTIGATE",
+          "conflict": 0.13450779101654523,
+          "uncertainty": 0.36108802121289507
+        },
+        {
+          "step": 11,
+          "action": 2,
+          "reward": -1.3,
+          "decision": "ESCALATE",
+          "true_class": "INVESTIGATE",
+          "conflict": 0.11782261748051143,
+          "uncertainty": 0.39297662048450865
+        },
+        {
+          "step": 12,
+          "action": 2,
+          "reward": 1.0,
+          "decision": "INVESTIGATE",
+          "true_class": "INVESTIGATE",
+          "conflict": 0.03927937976040278,
+          "uncertainty": 0.4725737298132173
+        },
+        {
+          "step": 13,
+          "action": 2,
+          "reward": 1.0,
+          "decision": "INVESTIGATE",
+          "true_class": "INVESTIGATE",
+          "conflict": 0.0831404861531852,
+          "uncertainty": 0.29086383495182894
+        },
+        {
+          "step": 14,
+          "action": 2,
+          "reward": -1.3,
+          "decision": "ESCALATE",
+          "true_class": "INVESTIGATE",
+          "conflict": 0.031614057010195186,
+          "uncertainty": 0.37336460976810026
+        },
+        {
+          "step": 15,
+          "action": 2,
+          "reward": 1.0,
+          "decision": "INVESTIGATE",
+          "true_class": "INVESTIGATE",
+          "conflict": 0.04316411257066487,
+          "uncertainty": 0.4419436047249669
+        },
+        {
+          "step": 16,
+          "action": 2,
+          "reward": 1.0,
+          "decision": "INVESTIGATE",
+          "true_class": "INVESTIGATE",
+          "conflict": 0.10672028823700164,
+          "uncertainty": 0.360983110261499
+        },
+        {
+          "step": 17,
+          "action": 2,
+          "reward": 1.0,
+          "decision": "INVESTIGATE",
+          "true_class": "INVESTIGATE",
+          "conflict": 0.1451730773443578,
+          "uncertainty": 0.35186742961372897
+        },
+        {
+          "step": 18,
+          "action": 2,
+          "reward": -1.3,
+          "decision": "ESCALATE",
+          "true_class": "INVESTIGATE",
+          "conflict": 0.14436681443381974,
+          "uncertainty": 0.46605753608564343
+        },
+        {
+          "step": 19,
+          "action": 2,
+          "reward": -1.5,
+          "decision": "ESCALATE",
+          "true_class": "INVESTIGATE",
+          "conflict": 0.035862609646300246,
+          "uncertainty": 0.40400278944922846
+        },
+        {
+          "step": 20,
+          "action": 2,
+          "reward": 1.5,
+          "decision": "INVESTIGATE",
+          "true_class": "INVESTIGATE",
+          "conflict": 0.16526299765139124,
+          "uncertainty": 0.3635580819636591
+        }
+      ]
+    },
+    {
+      "episode": 2,
+      "reward": 19.499999999999996,
+      "accuracy": 0.95,
+      "steps": 20,
+      "trajectory": [
+        {
+          "step": 1,
+          "action": 2,
+          "reward": 1.0,
+          "decision": "IGNORE",
+          "true_class": "IGNORE",
+          "conflict": 0.17691325464557453,
+          "uncertainty": 0.4409913968685596
+        },
+        {
+          "step": 2,
+          "action": 2,
+          "reward": 1.0,
+          "decision": "IGNORE",
+          "true_class": "IGNORE",
+          "conflict": 0.15732655247571192,
+          "uncertainty": 0.30168380720487586
+        },
+        {
+          "step": 3,
+          "action": 2,
+          "reward": -1.0,
+          "decision": "INVESTIGATE",
+          "true_class": "IGNORE",
+          "conflict": 0.2902302815031663,
+          "uncertainty": 0.49315931522262946
+        },
+        {
+          "step": 4,
+          "action": 2,
+          "reward": 1.0,
+          "decision": "IGNORE",
+          "true_class": "IGNORE",
+          "conflict": 0.15956603414876566,
+          "uncertainty": 0.32869308424716437
+        },
+        {
+          "step": 5,
+          "action": 2,
+          "reward": 1.0,
+          "decision": "IGNORE",
+          "true_class": "IGNORE",
+          "conflict": 0.17212343441600725,
+          "uncertainty": 0.377980504521689
+        },
+        {
+          "step": 6,
+          "action": 2,
+          "reward": 1.0,
+          "decision": "IGNORE",
+          "true_class": "IGNORE",
+          "conflict": 0.21297948458489083,
+          "uncertainty": 0.45829704320631875
+        },
+        {
+          "step": 7,
+          "action": 2,
+          "reward": 1.1,
+          "decision": "IGNORE",
+          "true_class": "IGNORE",
+          "conflict": 0.1204270165645931,
+          "uncertainty": 0.23275047755702782
+        },
+        {
+          "step": 8,
+          "action": 2,
+          "reward": 1.0,
+          "decision": "IGNORE",
+          "true_class": "IGNORE",
+          "conflict": 0.07071634414346266,
+          "uncertainty": 0.3410910497439007
+        },
+        {
+          "step": 9,
+          "action": 2,
+          "reward": 1.1,
+          "decision": "IGNORE",
+          "true_class": "IGNORE",
+          "conflict": 0.07303269420930543,
+          "uncertainty": 0.21927219784417895
+        },
+        {
+          "step": 10,
+          "action": 2,
+          "reward": 1.0,
+          "decision": "IGNORE",
+          "true_class": "IGNORE",
+          "conflict": 0.21945612032630546,
+          "uncertainty": 0.378235165809721
+        },
+        {
+          "step": 11,
+          "action": 2,
+          "reward": 1.0,
+          "decision": "IGNORE",
+          "true_class": "IGNORE",
+          "conflict": 0.1295719548367713,
+          "uncertainty": 0.34590164061466944
+        },
+        {
+          "step": 12,
+          "action": 2,
+          "reward": 1.0,
+          "decision": "IGNORE",
+          "true_class": "IGNORE",
+          "conflict": 0.04268037034141211,
+          "uncertainty": 0.29140867812146526
+        },
+        {
+          "step": 13,
+          "action": 2,
+          "reward": 1.0,
+          "decision": "IGNORE",
+          "true_class": "IGNORE",
+          "conflict": 0.06959004417449927,
+          "uncertainty": 0.3275365919771805
+        },
+        {
+          "step": 14,
+          "action": 2,
+          "reward": 1.0,
+          "decision": "IGNORE",
+          "true_class": "IGNORE",
+          "conflict": 0.22128462816489497,
+          "uncertainty": 0.2655704919007273
+        },
+        {
+          "step": 15,
+          "action": 2,
+          "reward": 1.0,
+          "decision": "IGNORE",
+          "true_class": "IGNORE",
+          "conflict": 0.10070985036895606,
+          "uncertainty": 0.26303347008051603
+        },
+        {
+          "step": 16,
+          "action": 2,
+          "reward": 1.0,
+          "decision": "IGNORE",
+          "true_class": "IGNORE",
+          "conflict": 0.04959076721483099,
+          "uncertainty": 0.3232088378474687
+        },
+        {
+          "step": 17,
+          "action": 2,
+          "reward": 1.1,
+          "decision": "IGNORE",
+          "true_class": "IGNORE",
+          "conflict": 0.16623177386966315,
+          "uncertainty": 0.2372969049523917
+        },
+        {
+          "step": 18,
+          "action": 2,
+          "reward": 1.0,
+          "decision": "IGNORE",
+          "true_class": "IGNORE",
+          "conflict": 0.06068273578015157,
+          "uncertainty": 0.34923070473657186
+        },
+        {
+          "step": 19,
+          "action": 2,
+          "reward": 1.0,
+          "decision": "IGNORE",
+          "true_class": "IGNORE",
+          "conflict": 0.12934417317993435,
+          "uncertainty": 0.27518897333512427
+        },
+        {
+          "step": 20,
+          "action": 2,
+          "reward": 2.2,
+          "decision": "IGNORE",
+          "true_class": "IGNORE",
+          "conflict": 0.017034786341303572,
+          "uncertainty": 0.34761159153074767
+        }
+      ]
+    },
+    {
+      "episode": 3,
+      "reward": -8.8,
+      "accuracy": 0.4,
+      "steps": 20,
+      "trajectory": [
+        {
+          "step": 1,
+          "action": 2,
+          "reward": -1.0,
+          "decision": "INVESTIGATE",
+          "true_class": "ESCALATE",
+          "conflict": 0.14021456896463214,
+          "uncertainty": 0.4526126941405969
+        },
+        {
+          "step": 2,
+          "action": 2,
+          "reward": -1.2,
+          "decision": "INVESTIGATE",
+          "true_class": "ESCALATE",
+          "conflict": 0.133207288496256,
+          "uncertainty": 0.2999665259004018
+        },
+        {
+          "step": 3,
+          "action": 2,
+          "reward": -1.3,
+          "decision": "INVESTIGATE",
+          "true_class": "ESCALATE",
+          "conflict": 0.12312322943279864,
+          "uncertainty": 0.42629598355969156
+        },
+        {
+          "step": 4,
+          "action": 2,
+          "reward": 0.8,
+          "decision": "ESCALATE",
+          "true_class": "ESCALATE",
+          "conflict": 0.1305751033036559,
+          "uncertainty": 0.3726993154911595
+        },
+        {
+          "step": 5,
+          "action": 2,
+          "reward": -1.3,
+          "decision": "INVESTIGATE",
+          "true_class": "ESCALATE",
+          "conflict": 0.14153386271117752,
+          "uncertainty": 0.46376579273324947
+        },
+        {
+          "step": 6,
+          "action": 2,
+          "reward": -1.3,
+          "decision": "INVESTIGATE",
+          "true_class": "ESCALATE",
+          "conflict": 0.06756156137233259,
+          "uncertainty": 0.34779555483323804
+        },
+        {
+          "step": 7,
+          "action": 2,
+          "reward": 0.7,
+          "decision": "ESCALATE",
+          "true_class": "ESCALATE",
+          "conflict": 0.07700867897010351,
+          "uncertainty": 0.41573305157498097
+        },
+        {
+          "step": 8,
+          "action": 2,
+          "reward": 0.8,
+          "decision": "ESCALATE",
+          "true_class": "ESCALATE",
+          "conflict": 0.1545646367427213,
+          "uncertainty": 0.2690696742417118
+        },
+        {
+          "step": 9,
+          "action": 2,
+          "reward": -1.3,
+          "decision": "INVESTIGATE",
+          "true_class": "ESCALATE",
+          "conflict": 0.17217970126032783,
+          "uncertainty": 0.40878429082189316
+        },
+        {
+          "step": 10,
+          "action": 2,
+          "reward": 0.8,
+          "decision": "ESCALATE",
+          "true_class": "ESCALATE",
+          "conflict": 0.07285153701655535,
+          "uncertainty": 0.4656922452119484
+        },
+        {
+          "step": 11,
+          "action": 2,
+          "reward": -1.3,
+          "decision": "INVESTIGATE",
+          "true_class": "ESCALATE",
+          "conflict": 0.16084518755264093,
+          "uncertainty": 0.3693566779619729
+        },
+        {
+          "step": 12,
+          "action": 2,
+          "reward": 0.8,
+          "decision": "ESCALATE",
+          "true_class": "ESCALATE",
+          "conflict": 0.0913873876234217,
+          "uncertainty": 0.3547056648795142
+        },
+        {
+          "step": 13,
+          "action": 2,
+          "reward": 1.0,
+          "decision": "ESCALATE",
+          "true_class": "ESCALATE",
+          "conflict": 0.12394314447822542,
+          "uncertainty": 0.4762158754995133
+        },
+        {
+          "step": 14,
+          "action": 2,
+          "reward": -1.2,
+          "decision": "INVESTIGATE",
+          "true_class": "ESCALATE",
+          "conflict": 0.17021885607624718,
+          "uncertainty": 0.4359387858590804
+        },
+        {
+          "step": 15,
+          "action": 2,
+          "reward": -1.3,
+          "decision": "INVESTIGATE",
+          "true_class": "ESCALATE",
+          "conflict": 0.135618968598105,
+          "uncertainty": 0.4388286599765119
+        },
+        {
+          "step": 16,
+          "action": 2,
+          "reward": -1.3,
+          "decision": "INVESTIGATE",
+          "true_class": "ESCALATE",
+          "conflict": 0.1200009723985069,
+          "uncertainty": 0.36542831271234505
+        },
+        {
+          "step": 17,
+          "action": 2,
+          "reward": -1.3,
+          "decision": "INVESTIGATE",
+          "true_class": "ESCALATE",
+          "conflict": 0.15997651264926302,
+          "uncertainty": 0.29422672578934495
+        },
+        {
+          "step": 18,
+          "action": 2,
+          "reward": 0.7,
+          "decision": "ESCALATE",
+          "true_class": "ESCALATE",
+          "conflict": 0.1892270142463784,
+          "uncertainty": 0.4130820661925909
+        },
+        {
+          "step": 19,
+          "action": 2,
+          "reward": 0.7,
+          "decision": "ESCALATE",
+          "true_class": "ESCALATE",
+          "conflict": 0.13650189074808208,
+          "uncertainty": 0.4284705899511728
+        },
+        {
+          "step": 20,
+          "action": 2,
+          "reward": -1.3,
+          "decision": "INVESTIGATE",
+          "true_class": "ESCALATE",
+          "conflict": 0.12598307737985917,
+          "uncertainty": 0.4170350623527245
+        }
+      ]
+    },
+    {
+      "episode": 4,
+      "reward": 15.0,
+      "accuracy": 0.85,
+      "steps": 20,
+      "trajectory": [
+        {
+          "step": 1,
+          "action": 2,
+          "reward": 1.0,
+          "decision": "INVESTIGATE",
+          "true_class": "INVESTIGATE",
+          "conflict": 0.08107305661673782,
+          "uncertainty": 0.29233260404397443
+        },
+        {
+          "step": 2,
+          "action": 2,
+          "reward": -1.0,
+          "decision": "IGNORE",
+          "true_class": "INVESTIGATE",
+          "conflict": 0.07606731238507491,
+          "uncertainty": 0.4725422965196676
+        },
+        {
+          "step": 3,
+          "action": 2,
+          "reward": 1.0,
+          "decision": "INVESTIGATE",
+          "true_class": "INVESTIGATE",
+          "conflict": 0.051444274618616496,
+          "uncertainty": 0.30963625935453337
+        },
+        {
+          "step": 4,
+          "action": 2,
+          "reward": 1.0,
+          "decision": "INVESTIGATE",
+          "true_class": "INVESTIGATE",
+          "conflict": 0.030341116611147006,
+          "uncertainty": 0.4012007459697928
+        },
+        {
+          "step": 5,
+          "action": 2,
+          "reward": 1.0,
+          "decision": "INVESTIGATE",
+          "true_class": "INVESTIGATE",
+          "conflict": 0.15301503751576523,
+          "uncertainty": 0.29444170562609406
+        },
+        {
+          "step": 6,
+          "action": 2,
+          "reward": -1.0,
+          "decision": "IGNORE",
+          "true_class": "INVESTIGATE",
+          "conflict": 0.091206879597388,
+          "uncertainty": 0.4597791738426429
+        },
+        {
+          "step": 7,
+          "action": 2,
+          "reward": -1.2,
+          "decision": "IGNORE",
+          "true_class": "INVESTIGATE",
+          "conflict": 0.07780733916745756,
+          "uncertainty": 0.4322972754452834
+        },
+        {
+          "step": 8,
+          "action": 2,
+          "reward": 1.0,
+          "decision": "INVESTIGATE",
+          "true_class": "INVESTIGATE",
+          "conflict": 0.14940412633020198,
+          "uncertainty": 0.34737930184599375
+        },
+        {
+          "step": 9,
+          "action": 2,
+          "reward": 1.0,
+          "decision": "INVESTIGATE",
+          "true_class": "INVESTIGATE",
+          "conflict": 0.09313025614392395,
+          "uncertainty": 0.3527914905649504
+        },
+        {
+          "step": 10,
+          "action": 2,
+          "reward": 1.0,
+          "decision": "INVESTIGATE",
+          "true_class": "INVESTIGATE",
+          "conflict": 0.20805554691600953,
+          "uncertainty": 0.33920082653970596
+        },
+        {
+          "step": 11,
+          "action": 2,
+          "reward": 1.0,
+          "decision": "INVESTIGATE",
+          "true_class": "INVESTIGATE",
+          "conflict": 0.07380698604609832,
+          "uncertainty": 0.3654150056186808
+        },
+        {
+          "step": 12,
+          "action": 2,
+          "reward": 1.0,
+          "decision": "INVESTIGATE",
+          "true_class": "INVESTIGATE",
+          "conflict": 0.07060442207539981,
+          "uncertainty": 0.4672725170504328
+        },
+        {
+          "step": 13,
+          "action": 2,
+          "reward": 1.0,
+          "decision": "INVESTIGATE",
+          "true_class": "INVESTIGATE",
+          "conflict": 0.05124171495175181,
+          "uncertainty": 0.45309643480925765
+        },
+        {
+          "step": 14,
+          "action": 2,
+          "reward": 1.0,
+          "decision": "INVESTIGATE",
+          "true_class": "INVESTIGATE",
+          "conflict": 0.16904689709535478,
+          "uncertainty": 0.31462917455675615
+        },
+        {
+          "step": 15,
+          "action": 2,
+          "reward": 1.0,
+          "decision": "INVESTIGATE",
+          "true_class": "INVESTIGATE",
+          "conflict": 0.17374092456282353,
+          "uncertainty": 0.28864891123974773
+        },
+        {
+          "step": 16,
+          "action": 2,
+          "reward": 1.0,
+          "decision": "INVESTIGATE",
+          "true_class": "INVESTIGATE",
+          "conflict": 0.13744204804600405,
+          "uncertainty": 0.44382059900012816
+        },
+        {
+          "step": 17,
+          "action": 2,
+          "reward": 1.0,
+          "decision": "INVESTIGATE",
+          "true_class": "INVESTIGATE",
+          "conflict": 0.19626855082856298,
+          "uncertainty": 0.2977955379011677
+        },
+        {
+          "step": 18,
+          "action": 2,
+          "reward": 1.0,
+          "decision": "INVESTIGATE",
+          "true_class": "INVESTIGATE",
+          "conflict": 0.14703239330395781,
+          "uncertainty": 0.4226857501710548
+        },
+        {
+          "step": 19,
+          "action": 2,
+          "reward": 1.0,
+          "decision": "INVESTIGATE",
+          "true_class": "INVESTIGATE",
+          "conflict": 0.10725707513919279,
+          "uncertainty": 0.327599448140264
+        },
+        {
+          "step": 20,
+          "action": 2,
+          "reward": 2.2,
+          "decision": "INVESTIGATE",
+          "true_class": "INVESTIGATE",
+          "conflict": 0.12328810581446063,
+          "uncertainty": 0.3327637685265259
+        }
+      ]
+    },
+    {
+      "episode": 5,
+      "reward": 22.800000000000004,
+      "accuracy": 1.0,
+      "steps": 20,
+      "trajectory": [
+        {
+          "step": 1,
+          "action": 2,
+          "reward": 1.0,
+          "decision": "IGNORE",
+          "true_class": "IGNORE",
+          "conflict": 0.06791766525390928,
+          "uncertainty": 0.3480308676769069
+        },
+        {
+          "step": 2,
+          "action": 2,
+          "reward": 1.0,
+          "decision": "IGNORE",
+          "true_class": "IGNORE",
+          "conflict": 0.11234657567963505,
+          "uncertainty": 0.39124375128899935
+        },
+        {
+          "step": 3,
+          "action": 2,
+          "reward": 1.0,
+          "decision": "IGNORE",
+          "true_class": "IGNORE",
+          "conflict": 0.052320285680655984,
+          "uncertainty": 0.26656500268918504
+        },
+        {
+          "step": 4,
+          "action": 2,
+          "reward": 1.0,
+          "decision": "IGNORE",
+          "true_class": "IGNORE",
+          "conflict": 0.03565537007010108,
+          "uncertainty": 0.34371189929716117
+        },
+        {
+          "step": 5,
+          "action": 2,
+          "reward": 1.1,
+          "decision": "IGNORE",
+          "true_class": "IGNORE",
+          "conflict": 0.07995683243586348,
+          "uncertainty": 0.3198957626272151
+        },
+        {
+          "step": 6,
+          "action": 2,
+          "reward": 1.1,
+          "decision": "IGNORE",
+          "true_class": "IGNORE",
+          "conflict": 0.07172183853140138,
+          "uncertainty": 0.32089487351343315
+        },
+        {
+          "step": 7,
+          "action": 2,
+          "reward": 1.1,
+          "decision": "IGNORE",
+          "true_class": "IGNORE",
+          "conflict": 0.08706578662386145,
+          "uncertainty": 0.3406237863822387
+        },
+        {
+          "step": 8,
+          "action": 2,
+          "reward": 1.1,
+          "decision": "IGNORE",
+          "true_class": "IGNORE",
+          "conflict": 0.11613768562940423,
+          "uncertainty": 0.34590033321596125
+        },
+        {
+          "step": 9,
+          "action": 2,
+          "reward": 1.1,
+          "decision": "IGNORE",
+          "true_class": "IGNORE",
+          "conflict": 0.09597792223943234,
+          "uncertainty": 0.38563264413504994
+        },
+        {
+          "step": 10,
+          "action": 2,
+          "reward": 1.1,
+          "decision": "IGNORE",
+          "true_class": "IGNORE",
+          "conflict": 0.1344824276452526,
+          "uncertainty": 0.29130121878558374
+        },
+        {
+          "step": 11,
+          "action": 2,
+          "reward": 1.1,
+          "decision": "IGNORE",
+          "true_class": "IGNORE",
+          "conflict": 0.16939274242537636,
+          "uncertainty": 0.4033151801842464
+        },
+        {
+          "step": 12,
+          "action": 2,
+          "reward": 1.1,
+          "decision": "IGNORE",
+          "true_class": "IGNORE",
+          "conflict": 0.10306018611327357,
+          "uncertainty": 0.3592006949300798
+        },
+        {
+          "step": 13,
+          "action": 2,
+          "reward": 1.1,
+          "decision": "IGNORE",
+          "true_class": "IGNORE",
+          "conflict": 0.06001319810592951,
+          "uncertainty": 0.29475006147396976
+        },
+        {
+          "step": 14,
+          "action": 2,
+          "reward": 1.1,
+          "decision": "IGNORE",
+          "true_class": "IGNORE",
+          "conflict": 0.040064709176036425,
+          "uncertainty": 0.3362554962923727
+        },
+        {
+          "step": 15,
+          "action": 2,
+          "reward": 1.1,
+          "decision": "IGNORE",
+          "true_class": "IGNORE",
+          "conflict": 0.05396995637297332,
+          "uncertainty": 0.38249889054591524
+        },
+        {
+          "step": 16,
+          "action": 2,
+          "reward": 1.1,
+          "decision": "IGNORE",
+          "true_class": "IGNORE",
+          "conflict": 0.07054771850568504,
+          "uncertainty": 0.27749940491779307
+        },
+        {
+          "step": 17,
+          "action": 2,
+          "reward": 1.1,
+          "decision": "IGNORE",
+          "true_class": "IGNORE",
+          "conflict": 0.10221788784454024,
+          "uncertainty": 0.32341971559807464
+        },
+        {
+          "step": 18,
+          "action": 2,
+          "reward": 1.1,
+          "decision": "IGNORE",
+          "true_class": "IGNORE",
+          "conflict": 0.07144754984855818,
+          "uncertainty": 0.31348104100351554
+        },
+        {
+          "step": 19,
+          "action": 2,
+          "reward": 1.1,
+          "decision": "IGNORE",
+          "true_class": "IGNORE",
+          "conflict": 0.08585637062422669,
+          "uncertainty": 0.4163029204346088
+        },
+        {
+          "step": 20,
+          "action": 2,
+          "reward": 2.3,
+          "decision": "IGNORE",
+          "true_class": "IGNORE",
+          "conflict": 0.05923993881030828,
+          "uncertainty": 0.40940419958358854
+        }
+      ]
+    },
+    {
+      "episode": 6,
+      "reward": 5.1,
+      "accuracy": 0.65,
+      "steps": 20,
+      "trajectory": [
+        {
+          "step": 1,
+          "action": 2,
+          "reward": 1.0,
+          "decision": "IGNORE",
+          "true_class": "IGNORE",
+          "conflict": 0.13960272467872872,
+          "uncertainty": 0.34702683296532605
+        },
+        {
+          "step": 2,
+          "action": 2,
+          "reward": -1.0,
+          "decision": "INVESTIGATE",
+          "true_class": "IGNORE",
+          "conflict": 0.15638630713137297,
+          "uncertainty": 0.4678657156161916
+        },
+        {
+          "step": 3,
+          "action": 2,
+          "reward": 1.0,
+          "decision": "IGNORE",
+          "true_class": "IGNORE",
+          "conflict": 0.1804168156435323,
+          "uncertainty": 0.4959051158469231
+        },
+        {
+          "step": 4,
+          "action": 2,
+          "reward": 1.0,
+          "decision": "IGNORE",
+          "true_class": "IGNORE",
+          "conflict": 0.08503079932289218,
+          "uncertainty": 0.3540129920162558
+        },
+        {
+          "step": 5,
+          "action": 2,
+          "reward": 1.0,
+          "decision": "IGNORE",
+          "true_class": "IGNORE",
+          "conflict": 0.09484474666721514,
+          "uncertainty": 0.3329641712184379
+        },
+        {
+          "step": 6,
+          "action": 2,
+          "reward": -1.0,
+          "decision": "INVESTIGATE",
+          "true_class": "IGNORE",
+          "conflict": 0.21166895467054617,
+          "uncertainty": 0.40221204752546547
+        },
+        {
+          "step": 7,
+          "action": 2,
+          "reward": 1.0,
+          "decision": "IGNORE",
+          "true_class": "IGNORE",
+          "conflict": 0.08056169157173841,
+          "uncertainty": 0.3404967640358562
+        },
+        {
+          "step": 8,
+          "action": 2,
+          "reward": 1.0,
+          "decision": "IGNORE",
+          "true_class": "IGNORE",
+          "conflict": 0.24462933213998883,
+          "uncertainty": 0.47502654538097033
+        },
+        {
+          "step": 9,
+          "action": 2,
+          "reward": -1.0,
+          "decision": "INVESTIGATE",
+          "true_class": "IGNORE",
+          "conflict": 0.21727553064397237,
+          "uncertainty": 0.47272536515924735
+        },
+        {
+          "step": 10,
+          "action": 2,
+          "reward": -1.2,
+          "decision": "INVESTIGATE",
+          "true_class": "IGNORE",
+          "conflict": 0.22746136726756583,
+          "uncertainty": 0.34989833578722573
+        },
+        {
+          "step": 11,
+          "action": 2,
+          "reward": -1.3,
+          "decision": "INVESTIGATE",
+          "true_class": "IGNORE",
+          "conflict": 0.1428725521998843,
+          "uncertainty": 0.453256713180231
+        },
+        {
+          "step": 12,
+          "action": 2,
+          "reward": 0.8,
+          "decision": "IGNORE",
+          "true_class": "IGNORE",
+          "conflict": 0.14446310289391706,
+          "uncertainty": 0.38528717812605945
+        },
+        {
+          "step": 13,
+          "action": 2,
+          "reward": -1.3,
+          "decision": "INVESTIGATE",
+          "true_class": "IGNORE",
+          "conflict": 0.14421253488883296,
+          "uncertainty": 0.39670900313716245
+        },
+        {
+          "step": 14,
+          "action": 2,
+          "reward": 0.8,
+          "decision": "IGNORE",
+          "true_class": "IGNORE",
+          "conflict": 0.11816640899592531,
+          "uncertainty": 0.4712253110301828
+        },
+        {
+          "step": 15,
+          "action": 2,
+          "reward": 1.0,
+          "decision": "IGNORE",
+          "true_class": "IGNORE",
+          "conflict": 0.2162816040750883,
+          "uncertainty": 0.47128265801708685
+        },
+        {
+          "step": 16,
+          "action": 2,
+          "reward": -1.2,
+          "decision": "INVESTIGATE",
+          "true_class": "IGNORE",
+          "conflict": 0.22319725474892552,
+          "uncertainty": 0.392774893765781
+        },
+        {
+          "step": 17,
+          "action": 2,
+          "reward": 1.0,
+          "decision": "IGNORE",
+          "true_class": "IGNORE",
+          "conflict": 0.07832663560874553,
+          "uncertainty": 0.3928489353683081
+        },
+        {
+          "step": 18,
+          "action": 2,
+          "reward": 1.0,
+          "decision": "IGNORE",
+          "true_class": "IGNORE",
+          "conflict": 0.08950894781250765,
+          "uncertainty": 0.3416506021124208
+        },
+        {
+          "step": 19,
+          "action": 2,
+          "reward": 1.0,
+          "decision": "IGNORE",
+          "true_class": "IGNORE",
+          "conflict": 0.12699199911285727,
+          "uncertainty": 0.4103879581282524
+        },
+        {
+          "step": 20,
+          "action": 2,
+          "reward": 1.5,
+          "decision": "IGNORE",
+          "true_class": "IGNORE",
+          "conflict": 0.06242998446654986,
+          "uncertainty": 0.41503295715217936
+        }
+      ]
+    },
+    {
+      "episode": 7,
+      "reward": 10.3,
+      "accuracy": 0.75,
+      "steps": 20,
+      "trajectory": [
+        {
+          "step": 1,
+          "action": 2,
+          "reward": 1.0,
+          "decision": "IGNORE",
+          "true_class": "IGNORE",
+          "conflict": 0.2570112855787167,
+          "uncertainty": 0.47735808920560907
+        },
+        {
+          "step": 2,
+          "action": 2,
+          "reward": -1.0,
+          "decision": "INVESTIGATE",
+          "true_class": "IGNORE",
+          "conflict": 0.29435454160314567,
+          "uncertainty": 0.4899972415085214
+        },
+        {
+          "step": 3,
+          "action": 2,
+          "reward": 1.0,
+          "decision": "IGNORE",
+          "true_class": "IGNORE",
+          "conflict": 0.10773199054391026,
+          "uncertainty": 0.35195907718479236
+        },
+        {
+          "step": 4,
+          "action": 2,
+          "reward": 1.0,
+          "decision": "IGNORE",
+          "true_class": "IGNORE",
+          "conflict": 0.26500865971702803,
+          "uncertainty": 0.41684361431627387
+        },
+        {
+          "step": 5,
+          "action": 2,
+          "reward": 1.0,
+          "decision": "IGNORE",
+          "true_class": "IGNORE",
+          "conflict": 0.11909248671780831,
+          "uncertainty": 0.38777388627851844
+        },
+        {
+          "step": 6,
+          "action": 2,
+          "reward": 1.0,
+          "decision": "IGNORE",
+          "true_class": "IGNORE",
+          "conflict": 0.17691884065927116,
+          "uncertainty": 0.47521487983980437
+        },
+        {
+          "step": 7,
+          "action": 2,
+          "reward": -1.0,
+          "decision": "INVESTIGATE",
+          "true_class": "IGNORE",
+          "conflict": 0.22477352511385015,
+          "uncertainty": 0.3920579784834629
+        },
+        {
+          "step": 8,
+          "action": 2,
+          "reward": 1.0,
+          "decision": "IGNORE",
+          "true_class": "IGNORE",
+          "conflict": 0.12666309027702993,
+          "uncertainty": 0.34643861180978414
+        },
+        {
+          "step": 9,
+          "action": 2,
+          "reward": -1.0,
+          "decision": "INVESTIGATE",
+          "true_class": "IGNORE",
+          "conflict": 0.11620092953387455,
+          "uncertainty": 0.4553023776388205
+        },
+        {
+          "step": 10,
+          "action": 2,
+          "reward": 1.0,
+          "decision": "IGNORE",
+          "true_class": "IGNORE",
+          "conflict": 0.17097365993183333,
+          "uncertainty": 0.4368841262151484
+        },
+        {
+          "step": 11,
+          "action": 2,
+          "reward": 1.0,
+          "decision": "IGNORE",
+          "true_class": "IGNORE",
+          "conflict": 0.11644103989170615,
+          "uncertainty": 0.432627741196125
+        },
+        {
+          "step": 12,
+          "action": 2,
+          "reward": 1.0,
+          "decision": "IGNORE",
+          "true_class": "IGNORE",
+          "conflict": 0.10717803757999535,
+          "uncertainty": 0.40783595671363937
+        },
+        {
+          "step": 13,
+          "action": 2,
+          "reward": 1.0,
+          "decision": "IGNORE",
+          "true_class": "IGNORE",
+          "conflict": 0.11211244070557339,
+          "uncertainty": 0.3827386796108453
+        },
+        {
+          "step": 14,
+          "action": 2,
+          "reward": -1.0,
+          "decision": "INVESTIGATE",
+          "true_class": "IGNORE",
+          "conflict": 0.14659449184388085,
+          "uncertainty": 0.47629669385927825
+        },
+        {
+          "step": 15,
+          "action": 2,
+          "reward": -1.2,
+          "decision": "INVESTIGATE",
+          "true_class": "IGNORE",
+          "conflict": 0.19775731985268397,
+          "uncertainty": 0.4306370085493286
+        },
+        {
+          "step": 16,
+          "action": 2,
+          "reward": 1.0,
+          "decision": "IGNORE",
+          "true_class": "IGNORE",
+          "conflict": 0.15520894490938467,
+          "uncertainty": 0.3974929225047626
+        },
+        {
+          "step": 17,
+          "action": 2,
+          "reward": 1.0,
+          "decision": "IGNORE",
+          "true_class": "IGNORE",
+          "conflict": 0.11433715195191073,
+          "uncertainty": 0.35279914178074656
+        },
+        {
+          "step": 18,
+          "action": 2,
+          "reward": 1.0,
+          "decision": "IGNORE",
+          "true_class": "IGNORE",
+          "conflict": 0.06306497460558975,
+          "uncertainty": 0.42861734198895035
+        },
+        {
+          "step": 19,
+          "action": 2,
+          "reward": 1.0,
+          "decision": "IGNORE",
+          "true_class": "IGNORE",
+          "conflict": 0.10596470952566689,
+          "uncertainty": 0.3444155574742217
+        },
+        {
+          "step": 20,
+          "action": 2,
+          "reward": 1.5,
+          "decision": "IGNORE",
+          "true_class": "IGNORE",
+          "conflict": 0.09856051668914968,
+          "uncertainty": 0.35750955231582704
+        }
+      ]
+    },
+    {
+      "episode": 8,
+      "reward": 15.0,
+      "accuracy": 0.85,
+      "steps": 20,
+      "trajectory": [
+        {
+          "step": 1,
+          "action": 2,
+          "reward": 1.0,
+          "decision": "INVESTIGATE",
+          "true_class": "INVESTIGATE",
+          "conflict": 0.17084698652587266,
+          "uncertainty": 0.30122995388517787
+        },
+        {
+          "step": 2,
+          "action": 2,
+          "reward": 1.0,
+          "decision": "INVESTIGATE",
+          "true_class": "INVESTIGATE",
+          "conflict": 0.06418929611821964,
+          "uncertainty": 0.3727885718135112
+        },
+        {
+          "step": 3,
+          "action": 2,
+          "reward": -1.0,
+          "decision": "IGNORE",
+          "true_class": "INVESTIGATE",
+          "conflict": 0.11465401013187572,
+          "uncertainty": 0.47733076340101444
+        },
+        {
+          "step": 4,
+          "action": 2,
+          "reward": 1.0,
+          "decision": "INVESTIGATE",
+          "true_class": "INVESTIGATE",
+          "conflict": 0.06193935306632052,
+          "uncertainty": 0.38177878485413086
+        },
+        {
+          "step": 5,
+          "action": 2,
+          "reward": 1.0,
+          "decision": "INVESTIGATE",
+          "true_class": "INVESTIGATE",
+          "conflict": 0.17966279316346262,
+          "uncertainty": 0.4899028617276113
+        },
+        {
+          "step": 6,
+          "action": 2,
+          "reward": 1.0,
+          "decision": "INVESTIGATE",
+          "true_class": "INVESTIGATE",
+          "conflict": 0.13160069594615717,
+          "uncertainty": 0.3093862523334979
+        },
+        {
+          "step": 7,
+          "action": 2,
+          "reward": 1.0,
+          "decision": "INVESTIGATE",
+          "true_class": "INVESTIGATE",
+          "conflict": 0.12761553983161036,
+          "uncertainty": 0.4464606018022141
+        },
+        {
+          "step": 8,
+          "action": 2,
+          "reward": 1.0,
+          "decision": "INVESTIGATE",
+          "true_class": "INVESTIGATE",
+          "conflict": 0.10420104206932145,
+          "uncertainty": 0.4439368070462978
+        },
+        {
+          "step": 9,
+          "action": 2,
+          "reward": 1.0,
+          "decision": "INVESTIGATE",
+          "true_class": "INVESTIGATE",
+          "conflict": 0.055653094615491526,
+          "uncertainty": 0.3360589680625168
+        },
+        {
+          "step": 10,
+          "action": 2,
+          "reward": 1.0,
+          "decision": "INVESTIGATE",
+          "true_class": "INVESTIGATE",
+          "conflict": 0.12633645503531568,
+          "uncertainty": 0.3567929531655451
+        },
+        {
+          "step": 11,
+          "action": 2,
+          "reward": 1.0,
+          "decision": "INVESTIGATE",
+          "true_class": "INVESTIGATE",
+          "conflict": 0.10414444966057429,
+          "uncertainty": 0.2899560499756686
+        },
+        {
+          "step": 12,
+          "action": 2,
+          "reward": 1.0,
+          "decision": "INVESTIGATE",
+          "true_class": "INVESTIGATE",
+          "conflict": 0.17007804596196674,
+          "uncertainty": 0.450387985565559
+        },
+        {
+          "step": 13,
+          "action": 2,
+          "reward": 1.0,
+          "decision": "INVESTIGATE",
+          "true_class": "INVESTIGATE",
+          "conflict": 0.07276330572619938,
+          "uncertainty": 0.2796853742707246
+        },
+        {
+          "step": 14,
+          "action": 2,
+          "reward": -1.0,
+          "decision": "IGNORE",
+          "true_class": "INVESTIGATE",
+          "conflict": 0.12322859460196571,
+          "uncertainty": 0.46104892672232634
+        },
+        {
+          "step": 15,
+          "action": 2,
+          "reward": 1.0,
+          "decision": "INVESTIGATE",
+          "true_class": "INVESTIGATE",
+          "conflict": 0.2173331852651074,
+          "uncertainty": 0.3355418647497466
+        },
+        {
+          "step": 16,
+          "action": 2,
+          "reward": 1.0,
+          "decision": "INVESTIGATE",
+          "true_class": "INVESTIGATE",
+          "conflict": 0.10384826483737863,
+          "uncertainty": 0.44902878139724467
+        },
+        {
+          "step": 17,
+          "action": 2,
+          "reward": 1.0,
+          "decision": "INVESTIGATE",
+          "true_class": "INVESTIGATE",
+          "conflict": 0.0878103134383384,
+          "uncertainty": 0.4096044822742779
+        },
+        {
+          "step": 18,
+          "action": 2,
+          "reward": 1.0,
+          "decision": "INVESTIGATE",
+          "true_class": "INVESTIGATE",
+          "conflict": 0.1556213251822392,
+          "uncertainty": 0.4195378535313399
+        },
+        {
+          "step": 19,
+          "action": 2,
+          "reward": -1.0,
+          "decision": "IGNORE",
+          "true_class": "INVESTIGATE",
+          "conflict": 0.1046275590939557,
+          "uncertainty": 0.478247224629645
+        },
+        {
+          "step": 20,
+          "action": 2,
+          "reward": 2.0,
+          "decision": "INVESTIGATE",
+          "true_class": "INVESTIGATE",
+          "conflict": 0.04771211929784114,
+          "uncertainty": 0.38361832557822084
+        }
+      ]
+    },
+    {
+      "episode": 9,
+      "reward": 23.2,
+      "accuracy": 1.0,
+      "steps": 20,
+      "trajectory": [
+        {
+          "step": 1,
+          "action": 2,
+          "reward": 1.0,
+          "decision": "IGNORE",
+          "true_class": "IGNORE",
+          "conflict": 0.3566924349884744,
+          "uncertainty": 0.42334341253043317
+        },
+        {
+          "step": 2,
+          "action": 2,
+          "reward": 1.1,
+          "decision": "IGNORE",
+          "true_class": "IGNORE",
+          "conflict": 0.16847689482812223,
+          "uncertainty": 0.20378712234402102
+        },
+        {
+          "step": 3,
+          "action": 2,
+          "reward": 1.0,
+          "decision": "IGNORE",
+          "true_class": "IGNORE",
+          "conflict": 0.39565691642235723,
+          "uncertainty": 0.4090590208515489
+        },
+        {
+          "step": 4,
+          "action": 2,
+          "reward": 1.0,
+          "decision": "IGNORE",
+          "true_class": "IGNORE",
+          "conflict": 0.2914415948364316,
+          "uncertainty": 0.36739035696594546
+        },
+        {
+          "step": 5,
+          "action": 2,
+          "reward": 1.1,
+          "decision": "IGNORE",
+          "true_class": "IGNORE",
+          "conflict": 0.2696985060006765,
+          "uncertainty": 0.2991116752112875
+        },
+        {
+          "step": 6,
+          "action": 2,
+          "reward": 1.1,
+          "decision": "IGNORE",
+          "true_class": "IGNORE",
+          "conflict": 0.3825345665132285,
+          "uncertainty": 0.3959834031234034
+        },
+        {
+          "step": 7,
+          "action": 2,
+          "reward": 1.1,
+          "decision": "IGNORE",
+          "true_class": "IGNORE",
+          "conflict": 0.4248728502435041,
+          "uncertainty": 0.44167985606903043
+        },
+        {
+          "step": 8,
+          "action": 2,
+          "reward": 1.1,
+          "decision": "IGNORE",
+          "true_class": "IGNORE",
+          "conflict": 0.36317549027081114,
+          "uncertainty": 0.34549677796922196
+        },
+        {
+          "step": 9,
+          "action": 2,
+          "reward": 1.1,
+          "decision": "IGNORE",
+          "true_class": "IGNORE",
+          "conflict": 0.35558134514785,
+          "uncertainty": 0.3474263669537172
+        },
+        {
+          "step": 10,
+          "action": 2,
+          "reward": 1.1,
+          "decision": "IGNORE",
+          "true_class": "IGNORE",
+          "conflict": 0.4218755204950789,
+          "uncertainty": 0.41603517443552934
+        },
+        {
+          "step": 11,
+          "action": 2,
+          "reward": 1.1,
+          "decision": "IGNORE",
+          "true_class": "IGNORE",
+          "conflict": 0.2540427745375078,
+          "uncertainty": 0.28793750586233
+        },
+        {
+          "step": 12,
+          "action": 2,
+          "reward": 1.1,
+          "decision": "IGNORE",
+          "true_class": "IGNORE",
+          "conflict": 0.4038299185947341,
+          "uncertainty": 0.39642249280415537
+        },
+        {
+          "step": 13,
+          "action": 2,
+          "reward": 1.1,
+          "decision": "IGNORE",
+          "true_class": "IGNORE",
+          "conflict": 0.2749531025048114,
+          "uncertainty": 0.266170263384092
+        },
+        {
+          "step": 14,
+          "action": 2,
+          "reward": 1.2,
+          "decision": "IGNORE",
+          "true_class": "IGNORE",
+          "conflict": 0.2296491873571374,
+          "uncertainty": 0.22659735512410428
+        },
+        {
+          "step": 15,
+          "action": 2,
+          "reward": 1.2,
+          "decision": "IGNORE",
+          "true_class": "IGNORE",
+          "conflict": 0.15686832882985977,
+          "uncertainty": 0.1883620790652417
+        },
+        {
+          "step": 16,
+          "action": 2,
+          "reward": 1.1,
+          "decision": "IGNORE",
+          "true_class": "IGNORE",
+          "conflict": 0.3682230106269157,
+          "uncertainty": 0.342359245533082
+        },
+        {
+          "step": 17,
+          "action": 2,
+          "reward": 1.2,
+          "decision": "IGNORE",
+          "true_class": "IGNORE",
+          "conflict": 0.1546107516361795,
+          "uncertainty": 0.18766612554867962
+        },
+        {
+          "step": 18,
+          "action": 2,
+          "reward": 1.1,
+          "decision": "IGNORE",
+          "true_class": "IGNORE",
+          "conflict": 0.2930832380784737,
+          "uncertainty": 0.38676805932381497
+        },
+        {
+          "step": 19,
+          "action": 2,
+          "reward": 1.1,
+          "decision": "IGNORE",
+          "true_class": "IGNORE",
+          "conflict": 0.29825372316276155,
+          "uncertainty": 0.2826635472824358
+        },
+        {
+          "step": 20,
+          "action": 2,
+          "reward": 2.3,
+          "decision": "IGNORE",
+          "true_class": "IGNORE",
+          "conflict": 0.27195726350478266,
+          "uncertainty": 0.27029387760284207
+        }
+      ]
+    },
+    {
+      "episode": 10,
+      "reward": 5.1000000000000005,
+      "accuracy": 0.65,
+      "steps": 20,
+      "trajectory": [
+        {
+          "step": 1,
+          "action": 2,
+          "reward": -1.0,
+          "decision": "INVESTIGATE",
+          "true_class": "ESCALATE",
+          "conflict": 0.20459244250559114,
+          "uncertainty": 0.441777198433184
+        },
+        {
+          "step": 2,
+          "action": 2,
+          "reward": -1.2,
+          "decision": "INVESTIGATE",
+          "true_class": "ESCALATE",
+          "conflict": 0.10817029328065318,
+          "uncertainty": 0.4217271270729204
+        },
+        {
+          "step": 3,
+          "action": 2,
+          "reward": 1.1,
+          "decision": "ESCALATE",
+          "true_class": "ESCALATE",
+          "conflict": 0.09055703975498863,
+          "uncertainty": 0.21029638008764226
+        },
+        {
+          "step": 4,
+          "action": 2,
+          "reward": -1.2,
+          "decision": "INVESTIGATE",
+          "true_class": "ESCALATE",
+          "conflict": 0.13024166986108457,
+          "uncertainty": 0.40411545320539854
+        },
+        {
+          "step": 5,
+          "action": 2,
+          "reward": -1.3,
+          "decision": "INVESTIGATE",
+          "true_class": "ESCALATE",
+          "conflict": 0.09312241872869824,
+          "uncertainty": 0.4202421637656177
+        },
+        {
+          "step": 6,
+          "action": 2,
+          "reward": -1.3,
+          "decision": "INVESTIGATE",
+          "true_class": "ESCALATE",
+          "conflict": 0.0946510029215074,
+          "uncertainty": 0.48432188079375676
+        },
+        {
+          "step": 7,
+          "action": 2,
+          "reward": 0.7,
+          "decision": "ESCALATE",
+          "true_class": "ESCALATE",
+          "conflict": 0.060387657542485346,
+          "uncertainty": 0.4623663435224606
+        },
+        {
+          "step": 8,
+          "action": 2,
+          "reward": 0.8,
+          "decision": "ESCALATE",
+          "true_class": "ESCALATE",
+          "conflict": 0.09608814051062341,
+          "uncertainty": 0.47755537515650753
+        },
+        {
+          "step": 9,
+          "action": 2,
+          "reward": 1.0,
+          "decision": "ESCALATE",
+          "true_class": "ESCALATE",
+          "conflict": 0.09806561310691728,
+          "uncertainty": 0.33394700093289287
+        },
+        {
+          "step": 10,
+          "action": 2,
+          "reward": 1.0,
+          "decision": "ESCALATE",
+          "true_class": "ESCALATE",
+          "conflict": 0.11637865368011084,
+          "uncertainty": 0.36563675692840913
+        },
+        {
+          "step": 11,
+          "action": 2,
+          "reward": 1.0,
+          "decision": "ESCALATE",
+          "true_class": "ESCALATE",
+          "conflict": 0.020939898550614695,
+          "uncertainty": 0.4271975537066555
+        },
+        {
+          "step": 12,
+          "action": 2,
+          "reward": 1.0,
+          "decision": "ESCALATE",
+          "true_class": "ESCALATE",
+          "conflict": 0.1368574327972605,
+          "uncertainty": 0.4228122096760376
+        },
+        {
+          "step": 13,
+          "action": 2,
+          "reward": 1.0,
+          "decision": "ESCALATE",
+          "true_class": "ESCALATE",
+          "conflict": 0.023625453243772687,
+          "uncertainty": 0.3606526205116616
+        },
+        {
+          "step": 14,
+          "action": 2,
+          "reward": 1.0,
+          "decision": "ESCALATE",
+          "true_class": "ESCALATE",
+          "conflict": 0.1049702567120447,
+          "uncertainty": 0.31822179010053175
+        },
+        {
+          "step": 15,
+          "action": 2,
+          "reward": 1.0,
+          "decision": "ESCALATE",
+          "true_class": "ESCALATE",
+          "conflict": 0.08853276947925812,
+          "uncertainty": 0.41275048132084463
+        },
+        {
+          "step": 16,
+          "action": 2,
+          "reward": -1.0,
+          "decision": "INVESTIGATE",
+          "true_class": "ESCALATE",
+          "conflict": 0.1406520218604661,
+          "uncertainty": 0.3683454750292137
+        },
+        {
+          "step": 17,
+          "action": 2,
+          "reward": 1.0,
+          "decision": "ESCALATE",
+          "true_class": "ESCALATE",
+          "conflict": 0.10871905854162586,
+          "uncertainty": 0.38299279906070227
+        },
+        {
+          "step": 18,
+          "action": 2,
+          "reward": 1.0,
+          "decision": "ESCALATE",
+          "true_class": "ESCALATE",
+          "conflict": 0.2110714468042466,
+          "uncertainty": 0.41401699213386606
+        },
+        {
+          "step": 19,
+          "action": 2,
+          "reward": 1.0,
+          "decision": "ESCALATE",
+          "true_class": "ESCALATE",
+          "conflict": 0.09298113744016576,
+          "uncertainty": 0.4084583018643824
+        },
+        {
+          "step": 20,
+          "action": 2,
+          "reward": -0.5,
+          "decision": "INVESTIGATE",
+          "true_class": "ESCALATE",
+          "conflict": 0.14397641612756837,
+          "uncertainty": 0.32927843493124753
+        }
+      ]
+    }
+  ],
+  "avg_reward": 11.370000000000001,
+  "avg_accuracy": 0.78,
+  "false_escalations": 6,
+  "missed_threats": 0
+}
