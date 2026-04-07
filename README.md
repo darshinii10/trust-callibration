@@ -1,4 +1,9 @@
 ---
+## Live Demo
+👉 https://huggingface.co/spaces/sanjhimandowara/trust-calibration
+---
+
+---
 title: Trust Calibration
 emoji: 🔥
 colorFrom: blue
@@ -253,6 +258,17 @@ PYTHONPATH=. streamlit run dashboard/streamlit_app.py
 
 Open:  
 http://localhost:8501  
+
+---
+
+## Model files
+Some checkpoint files are stored with Git LFS.
+
+After cloning, run:
+
+```bash
+git lfs install
+git lfs pull
 
 ---
 
