@@ -4,6 +4,7 @@ FastAPI server with endpoints for environment interaction and inference.
 
 from uuid import uuid4
 from pathlib import Path
+from typing import Optional
 
 import numpy as np
 import torch
@@ -30,7 +31,7 @@ app.add_middleware(
     allow_headers=["*"],
 )
 
-# Per-client session storage so a fresh TestClient does NOT inherit old reset state.
+# Per-client session storage so a fresh client does NOT inherit old reset state.
 # session_id -> {"env": TrustCalibrationEnv, "last_info": dict}
 app.state.sessions = {}
 
@@ -41,9 +42,11 @@ def _get_session(request: Request):
         return None
     return app.state.sessions.get(session_id)
 
+
 @app.get("/")
 async def root():
     return {"message": "Trust Calibration API is running"}
+
 
 @app.get("/health")
 async def health_check():
@@ -51,10 +54,13 @@ async def health_check():
 
 
 @app.post("/reset", response_model=ResetResponse)
-async def reset_environment(request: ResetRequest, response: Response):
+async def reset_environment(response: Response, request: Optional[ResetRequest] = None):
     try:
-        env = TrustCalibrationEnv(difficulty=request.difficulty, max_steps=20)
-        observation, info = env.reset(seed=request.seed)
+        difficulty = request.difficulty if request else "medium"
+        seed = request.seed if request else None
+
+        env = TrustCalibrationEnv(difficulty=difficulty, max_steps=20)
+        observation, info = env.reset(seed=seed)
 
         session_id = str(uuid4())
         app.state.sessions[session_id] = {
@@ -65,7 +71,7 @@ async def reset_environment(request: ResetRequest, response: Response):
         response.set_cookie("session_id", session_id)
 
         return ResetResponse(
-            observation=observation.tolist(),
+            observation=observation.tolist() if hasattr(observation, "tolist") else observation,
             info=info,
         )
     except Exception as e:
@@ -83,7 +89,7 @@ async def step_environment(request: StepRequest, http_request: Request):
         session["last_info"] = info
 
         return StepResponse(
-            observation=observation.tolist(),
+            observation=observation.tolist() if hasattr(observation, "tolist") else observation,
             reward=float(reward),
             terminated=bool(terminated),
             truncated=bool(truncated),
@@ -160,10 +166,16 @@ async def grade_decision(request: GraderRequest):
             feedback = f"Correct! {request.predicted_decision} matches ground truth."
         elif request.predicted_decision == "INVESTIGATE":
             score = 0.6
-            feedback = f"Partially correct. INVESTIGATE is a cautious intermediate action, but true class is {request.true_class}."
+            feedback = (
+                f"Partially correct. INVESTIGATE is a cautious intermediate action, "
+                f"but true class is {request.true_class}."
+            )
         else:
             score = 0.0
-            feedback = f"Incorrect. Predicted {request.predicted_decision}, but true class is {request.true_class}."
+            feedback = (
+                f"Incorrect. Predicted {request.predicted_decision}, "
+                f"but true class is {request.true_class}."
+            )
 
         if request.scenario_type == "adversarial_feed":
             feedback += " (Adversarial scenario - unreliable feed was misleading)"
